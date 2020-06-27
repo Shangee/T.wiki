@@ -1,5 +1,5 @@
 At first glance, data science might seem far removed from the field of law. However, many law firms are adopting data science practices to help improve efficiency in their work. Consider what data science is and how it can support your work in the legal field. 
-**What Is Data Science?**
+**What Is Data Science?**# What Is Data Science?*
 Data science is the practice of gathering, reviewing, and using data. [Data science](https://www.thinkful.com/blog/what-is-data-science/) has many different applications that affect the types of data and how it's used. Many industries are beginning to use data science to help them identify trends in demographics, purchasing, or other valuable areas. Often, companies will hire data scientists to structure methods for gathering and parsing data for effective use by the company. 
 **Data Science and the Law**# 
 Data science is just starting to impact the legal industry. Many law firms see the value in using data science to help with tasks like assigning pricing, preparing for litigation, improving processes, identifying trends, and supporting clients. Lawyers often use an enormous amount of data when working with clients. Data science can help support a variety of tasks within the legal field. 
